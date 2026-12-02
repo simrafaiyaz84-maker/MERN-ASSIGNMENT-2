@@ -1,5 +1,5 @@
 # MERN-ASSIGNMENT-2
 
-this is my first git repository.
+This is my first Git repository.
 <br>
-author - Simra 
+Author - Simra 
